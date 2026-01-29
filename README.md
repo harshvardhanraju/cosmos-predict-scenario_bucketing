@@ -103,6 +103,50 @@ All scripts use these offloading flags to fit in 80GB:
 - `--offload-guardrail-models` - Move safety models to CPU
 - `--offload-diffusion-model` - (14B only) Move diffusion model to CPU between steps
 
+## Resolution Support
+
+### 480p (848x480) - Fully Supported
+- Works on single H100 80GB with all offloading flags
+- Recommended for single-GPU setups
+
+### 720p (1280x720) - NOT Supported on Single H100
+
+**Why 720p fails on H100 80GB:**
+
+The VAE (Video Autoencoder) encoding step at 720p requires ~71GB of GPU memory for intermediate tensors during the 3D convolution forward pass. This is a fundamental limitation of the model architecture, not a software issue.
+
+| Component | Memory Usage |
+|-----------|-------------|
+| VAE Encoder | ~3 GB (weights) |
+| VAE Encoding Intermediate Tensors (720p) | ~71 GB (peak) |
+| **Total for encoding alone** | **~74 GB** |
+
+Even with the diffusion model fully offloaded to CPU, the VAE encoding step alone exceeds available memory due to:
+1. Large 3D convolution intermediate activations
+2. Memory fragmentation during tensor allocation
+3. CUDA memory management overhead
+
+**Solutions for 720p:**
+
+1. **Multi-GPU with Context Parallelism** (Recommended)
+   ```bash
+   torchrun --nproc_per_node=2 examples/inference.py \
+     --context-parallel-size 2 \
+     --resolution "720,1280" \
+     ...
+   ```
+
+2. **Use Higher-Memory GPUs**
+   - H200 (141GB) - Should work
+   - A100 80GB - Same limitation as H100
+   - Multi-GPU setup recommended
+
+3. **Future: Tiled VAE Encoding**
+   - Not currently supported in Cosmos Predict 2.5
+   - Would process video in spatial tiles to reduce peak memory
+
+See [docs/720p_memory_analysis.md](docs/720p_memory_analysis.md) for detailed technical analysis.
+
 ## Files
 
 ```
