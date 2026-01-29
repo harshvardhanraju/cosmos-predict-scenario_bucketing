@@ -1,0 +1,442 @@
+{
+  "1_day_clear_low_traffic_urban": {
+    "name": "1_day_clear_low_traffic_urban",
+    "description": "Day / Clear / Low traffic / Urban",
+    "prompt": "A dashcam video of an autonomous vehicle driving through a quiet urban street during a clear sunny day. Light traffic with few vehicles around. Clear visibility, well-lit road, residential or commercial area.",
+    "videos": [
+      {
+        "video_id": "0065fe83-c80cf6c3",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0065fe83-c80cf6c3.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 3
+      },
+      {
+        "video_id": "0090c713-683fc99a",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0090c713-683fc99a.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "0090c713-9d58a186",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0090c713-9d58a186.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "0048f391-2c5344eb",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0048f391-2c5344eb.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "00cb28b9-08a22af7",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00cb28b9-08a22af7.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 3
+      },
+      {
+        "video_id": "007ae77f-79995643",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/007ae77f-79995643.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "0000f77c-6257be58",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0000f77c-6257be58.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 2
+      },
+      {
+        "video_id": "0048f391-e9bfaf62",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0048f391-e9bfaf62.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "residential",
+        "vehicle_count": 0
+      },
+      {
+        "video_id": "003baca5-d6cd84e5",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/003baca5-d6cd84e5.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "residential",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "00054602-3bf57337",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00054602-3bf57337.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      }
+    ],
+    "total_count": 14
+  },
+  "2_day_clear_high_traffic_urban": {
+    "name": "2_day_clear_high_traffic_urban",
+    "description": "Day / Clear / High traffic / Urban",
+    "prompt": "A dashcam video of an autonomous vehicle driving through a busy urban intersection during a clear sunny day. Heavy traffic with many vehicles and pedestrians. Clear visibility, crowded city street with traffic lights.",
+    "videos": [
+      {
+        "video_id": "00067cfb-f1b91e3c",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00067cfb-f1b91e3c.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 18
+      },
+      {
+        "video_id": "00207869-046fa443",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00207869-046fa443.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 26
+      },
+      {
+        "video_id": "015ccf71-56e8d5b8",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/015ccf71-56e8d5b8.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 14
+      },
+      {
+        "video_id": "00787a90-b350f376",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00787a90-b350f376.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 13
+      },
+      {
+        "video_id": "010fc651-19922861",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/010fc651-19922861.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 11
+      },
+      {
+        "video_id": "012c8623-1782dc8b",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/012c8623-1782dc8b.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 10
+      },
+      {
+        "video_id": "002d290d-90f2bab2",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/002d290d-90f2bab2.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 12
+      },
+      {
+        "video_id": "00a1176f-5121b501",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00a1176f-5121b501.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 17
+      },
+      {
+        "video_id": "0052b279-87c692aa",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0052b279-87c692aa.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 21
+      },
+      {
+        "video_id": "015fe6c9-e880c0d7",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/015fe6c9-e880c0d7.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 23
+      }
+    ],
+    "total_count": 36
+  },
+  "3_night_clear_mixed_traffic_urban": {
+    "name": "3_night_clear_mixed_traffic_urban",
+    "description": "Night / Clear / Mixed traffic / Urban",
+    "prompt": "A dashcam video of an autonomous vehicle driving through an urban street at night. Moderate traffic with headlights visible. Street lights illuminating the road, neon signs and building lights in the background.",
+    "videos": [
+      {
+        "video_id": "00378858-c5f802ac",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00378858-c5f802ac.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 7
+      },
+      {
+        "video_id": "0114bdd0-f317da84",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0114bdd0-f317da84.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 2
+      },
+      {
+        "video_id": "013b7dd3-80000bcd",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/013b7dd3-80000bcd.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 12
+      },
+      {
+        "video_id": "00268999-a4b8e39d",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00268999-a4b8e39d.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 7
+      },
+      {
+        "video_id": "000d35d3-41990aa4",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/000d35d3-41990aa4.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 13
+      },
+      {
+        "video_id": "01128d0a-031e0a61",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/01128d0a-031e0a61.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "00a04f65-af2ab984",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00a04f65-af2ab984.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 19
+      },
+      {
+        "video_id": "0127cb3a-6be24a50",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0127cb3a-6be24a50.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 9
+      },
+      {
+        "video_id": "00211b17-ad3e206b",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00211b17-ad3e206b.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 9
+      },
+      {
+        "video_id": "00e5e793-22614772",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00e5e793-22614772.mov",
+        "weather": "clear",
+        "timeofday": "night",
+        "scene": "city street",
+        "vehicle_count": 1
+      }
+    ],
+    "total_count": 130
+  },
+  "4_day_rain_fog_mixed_traffic_urban": {
+    "name": "4_day_rain_fog_mixed_traffic_urban",
+    "description": "Day / Rain or Fog / Mixed traffic / Urban",
+    "prompt": "A dashcam video of an autonomous vehicle driving through an urban area during rainy or foggy weather. Wet road surface with reflections, reduced visibility. Vehicles have headlights on.",
+    "videos": [
+      {
+        "video_id": "00b04b30-2e874876",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00b04b30-2e874876.mov",
+        "weather": "snowy",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 4
+      },
+      {
+        "video_id": "01251d51-eb962582",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/01251d51-eb962582.mov",
+        "weather": "overcast",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 9
+      },
+      {
+        "video_id": "0096bcca-095d2c02",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0096bcca-095d2c02.mov",
+        "weather": "overcast",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 11
+      },
+      {
+        "video_id": "013ae324-36be6bc2",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/013ae324-36be6bc2.mov",
+        "weather": "overcast",
+        "timeofday": "dawn/dusk",
+        "scene": "city street",
+        "vehicle_count": 21
+      },
+      {
+        "video_id": "00b1dfed-a89dbe2b",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00b1dfed-a89dbe2b.mov",
+        "weather": "rainy",
+        "timeofday": "dawn/dusk",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "01041028-362385a9",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/01041028-362385a9.mov",
+        "weather": "overcast",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 15
+      },
+      {
+        "video_id": "002f8552-0cdd55c6",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/002f8552-0cdd55c6.mov",
+        "weather": "snowy",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 13
+      },
+      {
+        "video_id": "00de601c-cfa2404b",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00de601c-cfa2404b.mov",
+        "weather": "overcast",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 5
+      },
+      {
+        "video_id": "006a7635-c42f9f97",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/006a7635-c42f9f97.mov",
+        "weather": "overcast",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 12
+      },
+      {
+        "video_id": "012fdff1-9d1d0d1d",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/012fdff1-9d1d0d1d.mov",
+        "weather": "rainy",
+        "timeofday": "daytime",
+        "scene": "city street",
+        "vehicle_count": 8
+      }
+    ],
+    "total_count": 72
+  },
+  "5_highway_day_clear_medium_traffic": {
+    "name": "5_highway_day_clear_medium_traffic",
+    "description": "Highway / Day / Clear / Medium traffic",
+    "prompt": "A dashcam video of an autonomous vehicle driving on a highway during a clear sunny day. Medium traffic flow with vehicles in multiple lanes. Open road ahead, highway signs visible, guardrails on the sides.",
+    "videos": [
+      {
+        "video_id": "003e23ee-07d32feb",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/003e23ee-07d32feb.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 8
+      },
+      {
+        "video_id": "007da0eb-8cca23d7",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/007da0eb-8cca23d7.mov",
+        "weather": "partly cloudy",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 3
+      },
+      {
+        "video_id": "003baca5-ad660439",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/003baca5-ad660439.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 11
+      },
+      {
+        "video_id": "00a2e3ca-62992459",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00a2e3ca-62992459.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 9
+      },
+      {
+        "video_id": "0081e27b-17bf4a9e",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0081e27b-17bf4a9e.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 20
+      },
+      {
+        "video_id": "00d79c0a-23bea078",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00d79c0a-23bea078.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 13
+      },
+      {
+        "video_id": "00d7268f-fd4487be",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00d7268f-fd4487be.mov",
+        "weather": "partly cloudy",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 10
+      },
+      {
+        "video_id": "0049e5b8-725e21a0",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0049e5b8-725e21a0.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 10
+      },
+      {
+        "video_id": "00a1176f-0652080e",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00a1176f-0652080e.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 11
+      },
+      {
+        "video_id": "01118704-e91b1b1c",
+        "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/01118704-e91b1b1c.mov",
+        "weather": "clear",
+        "timeofday": "daytime",
+        "scene": "highway",
+        "vehicle_count": 5
+      }
+    ],
+    "total_count": 46
+  }
+}

@@ -1,0 +1,37 @@
+[
+  {
+    "bucket": "1_day_clear_low_traffic_urban",
+    "description": "Day / Clear / Low traffic / Urban",
+    "video_id": "0065fe83-c80cf6c3",
+    "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/0065fe83-c80cf6c3.mov",
+    "prompt": "A dashcam video of an autonomous vehicle driving through a quiet urban street during a clear sunny day. Light traffic with few vehicles around. Clear visibility, well-lit road, residential or commercial area."
+  },
+  {
+    "bucket": "2_day_clear_high_traffic_urban",
+    "description": "Day / Clear / High traffic / Urban",
+    "video_id": "00067cfb-f1b91e3c",
+    "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00067cfb-f1b91e3c.mov",
+    "prompt": "A dashcam video of an autonomous vehicle driving through a busy urban intersection during a clear sunny day. Heavy traffic with many vehicles and pedestrians. Clear visibility, crowded city street with traffic lights."
+  },
+  {
+    "bucket": "3_night_clear_mixed_traffic_urban",
+    "description": "Night / Clear / Mixed traffic / Urban",
+    "video_id": "00378858-c5f802ac",
+    "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00378858-c5f802ac.mov",
+    "prompt": "A dashcam video of an autonomous vehicle driving through an urban street at night. Moderate traffic with headlights visible. Street lights illuminating the road, neon signs and building lights in the background."
+  },
+  {
+    "bucket": "4_day_rain_fog_mixed_traffic_urban",
+    "description": "Day / Rain or Fog / Mixed traffic / Urban",
+    "video_id": "00b04b30-2e874876",
+    "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/00b04b30-2e874876.mov",
+    "prompt": "A dashcam video of an autonomous vehicle driving through an urban area during rainy or foggy weather. Wet road surface with reflections, reduced visibility. Vehicles have headlights on."
+  },
+  {
+    "bucket": "5_highway_day_clear_medium_traffic",
+    "description": "Highway / Day / Clear / Medium traffic",
+    "video_id": "003e23ee-07d32feb",
+    "video_path": "/workspace/cosmos-predict/dataset/bdd100k/videos/train/003e23ee-07d32feb.mov",
+    "prompt": "A dashcam video of an autonomous vehicle driving on a highway during a clear sunny day. Medium traffic flow with vehicles in multiple lanes. Open road ahead, highway signs visible, guardrails on the sides."
+  }
+]
